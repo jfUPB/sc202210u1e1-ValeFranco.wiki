@@ -1,6 +1,6 @@
-# Sustentación 
+#  Sustentación 
 
-1. Asi se veria en lenguaje de alto nivel, en este caso con c#.
+## 1. Asi se veria en lenguaje de alto nivel, en este caso con c#.
 
 static void Main(string[] args)
 
@@ -49,7 +49,7 @@ static void Main(string[] args)
 
   }
 
-2. Cada instrucción de alto a nivel corresponde a las siguientes instrucciones de bajo nivel.
+## 2. Cada instrucción de alto a nivel corresponde a las siguientes instrucciones de bajo nivel.
 Para la sustentación de este punto dejare un link a continuación donde explico gráficamente a que corresponde cada instrucción.
 
 link:
