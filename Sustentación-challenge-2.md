@@ -51,4 +51,4 @@ static void Main(string[] args)
 
 2. Cada instrucción de alto a nivel corresponde a las siguientes instrucciones de bajo nivel.
 
-![Imagen de explicación ](https://upbeduco-my.sharepoint.com/:i:/g/personal/valentina_francoa_upb_edu_co/EQlZr1rg_7tFsr8rV04Q9dgBk5DhGlbJxD3smNaP-s8OPw?e=eM1I9A)
+[https://bit.ly/34RSGl2](Explicación de cada instrucción imagen:)
