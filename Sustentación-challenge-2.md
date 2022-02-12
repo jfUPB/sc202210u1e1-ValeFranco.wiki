@@ -50,5 +50,7 @@ static void Main(string[] args)
   }
 
 2. Cada instrucción de alto a nivel corresponde a las siguientes instrucciones de bajo nivel.
+Para la sustentación de este punto dejare un link a continuación donde explico graficamente en una imagen a que corresponde cada instrucción.
 
+link:
 [https://bit.ly/34RSGl2](Explicación de cada instrucción imagen:)
