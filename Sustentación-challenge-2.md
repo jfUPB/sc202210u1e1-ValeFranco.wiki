@@ -53,4 +53,4 @@ static void Main(string[] args)
 Para la sustentación de este punto dejare un link a continuación donde explico gráficamente a que corresponde cada instrucción.
 
 link:
-[https://bit.ly/34RSGl2](Explicación de cada instrucción imagen:)
+![Imagen de explicación ](https://drive.google.com/file/d/1aFomplfkwR5gIAnIdU7j6knzROsyo6Sc/view?usp=sharing)
